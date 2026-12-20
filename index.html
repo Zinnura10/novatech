@@ -1,1 +1,49 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NovaTech</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
+<header>
+    <h2>NovaTech</h2>
+    <nav>
+        <a href="#home">Bosh sahifa</a>
+        <a href="#products">Mahsulotlar</a>
+        <a href="#about">Biz haqimizda</a>
+    </nav>
+    <button id="cartButton">Savat (<span id="cartCount">0</span>)</button>
+</header>
+
+<section class="hero" id="home">
+    <div>
+        <h1>Texnologiya olami</h1>
+        <p>Zamonaviy qurilmalar bir joyda.</p>
+        <a href="#products" class="btn">Xarid qilish</a>
+    </div>
+    <div class="hero-icon">💻</div>
+</section>
+
+<section class="products" id="products">
+    <h2>Mahsulotlar</h2>
+    <input type="search" id="searchInput"
+           placeholder="Mahsulot qidirish...">
+    <div class="product-list" id="productList"></div>
+</section>
+
+<section class="about" id="about">
+    <h2>Biz haqimizda</h2>
+    <p>NovaTech — zamonaviy elektronika internet do‘koni.</p>
+</section>
+
+<footer>
+    <h2>NovaTech</h2>
+    <p>© 2026 Barcha huquqlar himoyalangan.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
