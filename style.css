@@ -152,3 +152,15 @@ footer {
         grid-template-columns: repeat(2, 1fr);
     }
 }
+@media (max-width: 700px) {
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px 16px;
+    }
+
+    nav a {
+        margin: 0;
+        white-space: nowrap;
+    }
+}
